@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANDOM NUMBER GENERATOR</title>
+</head>
+<style>
+    body{
+        background-color: rgb(231, 179, 111);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    div{
+        text-align: center;
+        width: 250px;
+        background-color: blanchedalmond;
+        border: 1px solid gainsboro;
+        border-radius: 14px;
+        box-shadow: 0 0 12px rgb(147, 118, 30);
+        margin: 20px;
+        padding: 18px;
+    }
+    h1{
+        font-size: 36px;
+        font-family: sans-serif;
+    }
+    p{
+        font-size: 35px;
+    }
+    button{
+        padding: 10px 25px;
+        background-color: rgb(241, 156, 103);
+        border: 0.5px solid brown;
+        border-radius: 6px;
+    }
+</style>
+<body>
+    <div>
+        <h1>Generate any random number</h1>
+        <p>0</p>
+        <button id="Generate">Generate</button>
+    </div>
+    
+    <script>
+        const num = document.querySelector("p")
+        const gen = document.getElementById("Generate")
+
+        gen.addEventListener('click', () => {
+            let rand = Math.floor(Math.random() * 100)
+            num.textContent = rand
+        })
+    </script>
+</body>
+</html>
